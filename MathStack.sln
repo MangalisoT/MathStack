@@ -1,0 +1,38 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MathAPI", "MathAPI", "{C2DCE0BC-35FB-F8CB-7392-62DA2FF19CE3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "MathAPI Client", "MathAPI Client", "{97E2D888-8ADF-24C5-E513-115A8B27DBE7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathAPI", "MathAPI\MathAPI\MathAPI.csproj", "{7D9E9C0A-F847-5E06-DD57-0DC126FBDDD8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MathAPIClient", "MathAPI Client\MathAPIClient\MathAPIClient.csproj", "{D8AF00BA-0293-1546-8F98-32E5FE055AEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D9E9C0A-F847-5E06-DD57-0DC126FBDDD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D9E9C0A-F847-5E06-DD57-0DC126FBDDD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D9E9C0A-F847-5E06-DD57-0DC126FBDDD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D9E9C0A-F847-5E06-DD57-0DC126FBDDD8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8AF00BA-0293-1546-8F98-32E5FE055AEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8AF00BA-0293-1546-8F98-32E5FE055AEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8AF00BA-0293-1546-8F98-32E5FE055AEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8AF00BA-0293-1546-8F98-32E5FE055AEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7D9E9C0A-F847-5E06-DD57-0DC126FBDDD8} = {C2DCE0BC-35FB-F8CB-7392-62DA2FF19CE3}
+		{D8AF00BA-0293-1546-8F98-32E5FE055AEF} = {97E2D888-8ADF-24C5-E513-115A8B27DBE7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2EAD6853-FB84-4C43-B658-369823DF6AE4}
+	EndGlobalSection
+EndGlobal

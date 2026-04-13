@@ -1,0 +1,8 @@
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\MathAPI.csproj.AssemblyReference.cache
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\MathAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\MathAPI.AssemblyInfoInputs.cache
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\MathAPI.AssemblyInfo.cs
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\MathAPI.csproj.CoreCompileInputs.cache
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\MathAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\VS Code Development\MathAPI\MathAPI\obj\Debug\net8.0\MathAPI.MvcApplicationPartsAssemblyInfo.cache
