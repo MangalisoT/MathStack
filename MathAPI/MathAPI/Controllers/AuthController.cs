@@ -11,22 +11,23 @@ using Newtonsoft.Json;
 
 namespace MathAPI.Controllers
 {
-    [ApiController]
     [Route("api/[controller]")]
+    [ApiController]
     public class AuthController : Controller
     {
-        private readonly IConfiguration configuration;
-        private readonly FirebaseAuthProvider auth;
-        private byte[] key;
+        private readonly IConfiguration _configuration;
+        private readonly FirebaseAuthProvider _auth;
+        private readonly byte[] _key;
 
         public AuthController(IConfiguration configuration)
         {
-            configuration = configuration;
-            var firebaseApiKey = configuration["FirebaseMathApp"];
-            var jwtKey = configuration["MathAppJwtKey"];
-            
-            auth = new FirebaseAuthProvider(new FirebaseConfig(firebaseApiKey));
-            key = Encoding.ASCII.GetBytes(jwtKey);
+            _configuration = configuration;
+
+            var firebaseApiKey = _configuration["FirebaseMathApp"];
+            var jwtKey = _configuration["MathAppJwtKey"];
+
+            _auth = new FirebaseAuthProvider(new FirebaseConfig(firebaseApiKey));
+            _key = Encoding.ASCII.GetBytes(jwtKey);
         }
 
         [HttpPost("Register")]
@@ -34,9 +35,9 @@ namespace MathAPI.Controllers
         {
             try
             {
-                await auth.CreateUserWithEmailAndPasswordAsync(login.Email, login.Password);
+                await _auth.CreateUserWithEmailAndPasswordAsync(login.Email, login.Password);
 
-                var fbAuthLink = await auth.SignInWithEmailAndPasswordAsync(login.Email, login.Password);
+                var fbAuthLink = await _auth.SignInWithEmailAndPasswordAsync(login.Email, login.Password);
                 string currentUserId = fbAuthLink.User.LocalId;
                 string currentUserEmail = fbAuthLink.User.Email;
 
@@ -55,7 +56,7 @@ namespace MathAPI.Controllers
                     {
                         Subject = new ClaimsIdentity(claims),
                         Expires = DateTime.UtcNow.AddDays(1),
-                        SigningCredentials = new SigningCredentials(new SymmetricSecurityKey(key), SecurityAlgorithms.HmacSha256Signature)
+                        SigningCredentials = new SigningCredentials(new SymmetricSecurityKey(_key), SecurityAlgorithms.HmacSha256Signature)
                     };
 
                     var token = tokenHandler.CreateToken(tokenDescriptor);
@@ -81,7 +82,7 @@ namespace MathAPI.Controllers
         {
             try
             {
-                var fbAuthLink = await auth.SignInWithEmailAndPasswordAsync(login.Email, login.Password);
+                var fbAuthLink = await _auth.SignInWithEmailAndPasswordAsync(login.Email, login.Password);
                 string currentUserId = fbAuthLink.User.LocalId;
                 string currentUserEmail = fbAuthLink.User.Email;
 
@@ -100,7 +101,7 @@ namespace MathAPI.Controllers
                     {
                         Subject = new ClaimsIdentity(claims),
                         Expires = DateTime.UtcNow.AddDays(1),
-                        SigningCredentials = new SigningCredentials(new SymmetricSecurityKey(key), SecurityAlgorithms.HmacSha256Signature)
+                        SigningCredentials = new SigningCredentials(new SymmetricSecurityKey(_key), SecurityAlgorithms.HmacSha256Signature)
                     };
 
                     var token = tokenHandler.CreateToken(tokenDescriptor);

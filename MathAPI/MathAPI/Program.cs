@@ -10,14 +10,12 @@ var connectionString = builder.Configuration["Math_DB"];
 var jwtKey = builder.Configuration["MathAppJwtKey"];
 var firebaseApiKey = builder.Configuration["FirebaseMathApp"];
 
-// Add services to the container.
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 builder.Services.AddDbContext<MathDbContext>(options =>
     options.UseSqlServer(connectionString));
-
 
 var key = Encoding.ASCII.GetBytes(jwtKey);
 
@@ -38,8 +36,6 @@ builder.Services.AddAuthentication(options =>
     };
 });
 
-
-var app = builder.Build();
 
 var app = builder.Build();
 
