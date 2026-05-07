@@ -1,2 +1,5 @@
-.env
+bin/
+obj/
 .vs/
+.env
+node_modules/
